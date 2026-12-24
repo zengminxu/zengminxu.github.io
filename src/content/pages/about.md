@@ -9,7 +9,7 @@ seo:
 <h2 class="mx-auto text-center !mt-6">Zengmin Xu</h2>
 
 - Ph.D. in National Multimedia Software Engineering Technology Research Center, specializing in Computer Application Technology at Wuhan University.
-- Associate Professor and Master's Supervisor at Guilin University of Electronic Technology.
+- Professor and Master's Supervisor at Guilin University of Electronic Technology.
 - External Expert at China-ASEAN Information Port Co., Ltd.
 - Founder of Anview.ai.
 

@@ -31,7 +31,7 @@ export type SiteConfig = {
 
 const siteConfig: SiteConfig = {
     title: 'Zengmin Xu',
-    subtitle: 'Associate Professor',
+    subtitle: 'Professor',
     description: 'Website for Zengmin Xu and the research group.',
     headerNavLinks: [
         {
